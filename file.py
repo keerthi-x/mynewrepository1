@@ -1,1 +1,1 @@
-print ("HELLO  WORD")
+print ("HEL LO  WORD")
